@@ -10,24 +10,36 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+Bad Data Visualization Example: http://averagemaps.blogspot.com/2013/10/isoline-map.html
+      Why this visualization is classified as bad:
+      - This visualization attempts to communicate global temperature variation using an isoline map. While visually striking, it exhibits several weaknesses that limit its effectiveness as a communication tool.
+      - First, the visualization lacks essential contextual information. The data source, time period, and measurement methodology are not clearly indicated. According to course material, effective visualization must allow viewers to assess credibility and interpret results within context; without provenance, the visualization cannot be critically evaluated.
+      - Second, the classification of temperature intervals is problematic. The discrete bands represent differences of up to 700 hours between categories, yet these transitions are shown as abrupt color steps. This violates principles of perceptual accuracy, as viewers may infer sharp boundaries where the underlying data are continuous. A continuous variable such as temperature is more appropriately represented using smooth gradients.
+      - Third, the absence of geographic reference cues reduces interpretability. Without latitude and longitude lines, country boundaries, or terrain indicators, users struggle to relate the visual patterns to real-world locations. This limits the visualization’s usefulness for analytical or educational purposes.
+      - Finally, while the color scheme transitions intuitively from cool blues to warm reds, it does not account for accessibility concerns such as color-vision deficiency, nor does it include a clearly labeled legend indicating exact numeric values.
 
 
-
-
-
-
+Good Data Visualization Example: https://public.tableau.com/app/profile/athnfrnclr/viz/MakeoverMondayWeek1_17681354515790/TallestRollerCoastersintheWorld
+    Why this visualization is classified as good:
+    - This Tableau visualization effectively communicates information about the tallest roller coasters in the world through thoughtful design aligned with purpose, audience, and medium.
+    - First, the visual design strongly reinforces the narrative theme. The vertical layout mirrors the concept of height, while the color palette and graphic elements (such as clouds and structural lines) support intuitive interpretation. This alignment between form and message enhances comprehension and engagement.
+    - Second, the visualization demonstrates effective information hierarchy. Primary data (roller coaster heights) are immediately visible, while secondary information is available through interactive tooltips and expandable elements. This supports both casual viewers and users seeking deeper exploration.
+    - Third, the visualization makes excellent use of the interactive medium. Hover interactions, embedded guides, and clickable information panels allow users to explore the dataset without overwhelming the initial display, consistent with best practices for digital visualization.
+    - Finally, the chart employs clear labeling and consistent encoding, reducing cognitive load and enabling quick comparison between categories.
 
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
+    How this bad visualization could be improved:
+      - Provide contextual metadata, including data source, year(s) represented, units, and uncertainty, to support informed interpretation.
+      - Replace discrete classification with a continuous color scale, ensuring that the visual encoding matches the continuous nature of temperature data.
+      - Add geographic reference features, such as latitude–longitude gridlines, country labels, or subtle terrain shading, to anchor interpretation spatially.
+      - Improve accessibility, for example by using a perceptually uniform color map and including numeric labels or interactive tooltips where possible.
 
-
-
-
-
-
+    How this good visualization could be improved:
+    - Improve cross-medium accessibility. The visualization relies heavily on interactivity; if exported to static or print formats, much contextual information would be lost. Providing a simplified static version or annotations would improve portability.
+    - Refine visual emphasis. Certain decorative structural elements draw attention away from the main data. Reducing visual prominence in nonessential regions would strengthen focus on the core message.
+    - Enhance text legibility. Some fonts are relatively small and thin, which may reduce readability for users with visual impairments or on smaller screens.
       
       ```
 - Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
